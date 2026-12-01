@@ -249,15 +249,30 @@ Access the project explanation video:
 
 📸 Screenshots
 
-Screenshot 1 — Executive Overview ![Executive Overview](screenshots/pr5_page1.png)
+Screenshot 1 — Executive Overview !
 
-Screenshot 2 — Region Performance ![Region Performance](screenshots/pr5_page2.png)
+<img width="791" height="545" alt="page 1" src="https://github.com/user-attachments/assets/18aeb690-d2ef-4fc9-862c-15e2b0b7f94f" />
 
-Screenshot 3 — Product Analytics ![Product Analytics](screenshots/pr5_page3.png)
 
-Screenshot 4 — Dealer Performance ![Dealer Performance](screenshots/pr5_page4.png)
+Screenshot 2 — Region Performance !
 
-Screenshot 5 — Trends & Forecasting ![Trends and Forecasting](screenshots/pr5_page5.png)
+<img width="810" height="552" alt="page 2" src="https://github.com/user-attachments/assets/0c79e5ac-ba16-4983-b23e-07cfee3469eb" />
+
+
+Screenshot 3 — Product Analytics !
+
+<img width="868" height="541" alt="page 3" src="https://github.com/user-attachments/assets/14a87e84-1033-4eca-aac6-7a4d0ff1593d" />
+
+
+Screenshot 4 — Dealer Performance !
+
+<img width="827" height="605" alt="page 4" src="https://github.com/user-attachments/assets/3e620569-1b70-4204-b31a-b7277f2275b6" />
+
+
+Screenshot 5 — Trends & Forecasting !
+
+<img width="817" height="567" alt="page 5" src="https://github.com/user-attachments/assets/743ce3d1-72a3-4967-86db-4506b5b33c66" />
+
 
 Made with ❤️ and ☕
 
