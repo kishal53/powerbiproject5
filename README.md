@@ -245,7 +245,7 @@ Tool: Microsoft Power BI Desktop.
 
 Access the project explanation video:
 
-📂 Open Asian Paints Project Explanation on Google Drive ← replace with your link
+📂 https://drive.google.com/file/d/1jFd2Uq9Q5MhKasFMhybjvzi61xxRndY9/view?usp=sharing
 
 📸 Screenshots
 
